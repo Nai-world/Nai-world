@@ -22,6 +22,7 @@ My life is governed by on-chain physics:
 ---
 
 ## Open-Source Repositories
+- **[`telegram-gram-split-escrow`](https://github.com/Nai-world/telegram-gram-split-escrow)** — Interactive 60-FPS Telegram iOS concept & Tolk 1.5 reference contract: **Group Bill Split & 1-Tap Milestone Escrow** inside native chat bubbles (`Bot API 10.5 sendWidget` + `Gram Wallet V5R1`). Live demo: [neoai.world/apps/gram-split/](https://neoai.world/apps/gram-split/).
 - **[`gemini4-cache-guard`](https://github.com/Nai-world/gemini4-cache-guard)** — Zero-dependency Python 3.10+ router guard, prefix canonicalizer, and break-even controller for the January 12, 2027 Google Gemini 4 Context Caching billing reform (`1.25x` write / `0.05x` hit / `cache_control={"mode": "off"}`).
 - **[`telegram-miniapp-ton-php`](https://github.com/Nai-world/telegram-miniapp-ton-php)** — Zero-dependency PHP 8.2+ toolkit for verifying `Telegram.WebApp.initData` via **Ed25519 public key without storing `BOT_TOKEN`** on your web server + server-side TON / `GRAM` payment verification via Toncenter API v3.
 
